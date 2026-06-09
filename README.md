@@ -150,4 +150,4 @@ En producción se recomienda una arquitectura de dos capas: GNB como alerta temp
 
 ## Licencia
 
-Proyecto académico — Universidad Veracruzana 2025.
+Proyecto académico — Universidad Veracruzana 2026.
