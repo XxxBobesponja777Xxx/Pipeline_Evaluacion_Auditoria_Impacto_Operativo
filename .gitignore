@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset (no subir el CSV por peso y licencia)
+*.csv
+cybersecurity_intrusion_data.csv
+
+# Resultados generados (opcionales, se regeneran ejecutando el notebook)
+# Comentar estas líneas si quieren incluir las imágenes en el repo
+resultados_pipeline_final/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log
